@@ -56,6 +56,73 @@
           }
         ]
       }
+    ],
+    "redirects": [
+      {
+        "source": "/laptops/hp-15-smartchoice-ryzen-3-7320u",
+        "destination": "/laptops/best-laptop-under-40000-india-2026",
+        "type": 301
+      },
+      {
+        "source": "/desktops/chist-i7-full-setup-desktop",
+        "destination": "/desktops",
+        "type": 301
+      },
+      {
+        "source": "/cookies",
+        "destination": "/privacy",
+        "type": 301
+      },
+      {
+        "source": "/cookies/",
+        "destination": "/privacy",
+        "type": 301
+      },
+      {
+        "source": "/laptops/dell-pro-15-2026-core-3",
+        "destination": "/laptops",
+        "type": 301
+      },
+      {
+        "source": "/laptops/hp-professional-15-2025-g10",
+        "destination": "/laptops",
+        "type": 301
+      },
+      {
+        "source": "/desktops/krynorcxy-i7-3770-gaming-pc",
+        "destination": "/desktops/best-gaming-pc-under-50000",
+        "type": 301
+      },
+      {
+        "source": "/laptops/hp-professional-15-2026-core-3",
+        "destination": "/laptops",
+        "type": 301
+      },
+      {
+        "source": "/desktops/best-desktop-under-15000",
+        "destination": "/desktops",
+        "type": 301
+      },
+      {
+        "source": "/desktops/gaming-desktop-under-40000",
+        "destination": "/desktops/gaming-pc-under-30000",
+        "type": 301
+      },
+      {
+        "source": "/headphones",
+        "destination": "/earbuds/best-earbuds-under-2000-india-2026",
+        "type": 301
+      },
+      {
+        "source": "/desktops/chist-i7-extreme-gaming-pc",
+        "destination": "/desktops/best-gaming-pc-under-50000",
+        "type": 301
+      },
+      {
+        "source": "/desktops/krynorcxy-i7-3770-rgb-6fan",
+        "destination": "/desktops/best-gaming-pc-under-50000",
+        "type": 301
+      }
     ]
   }
 }
